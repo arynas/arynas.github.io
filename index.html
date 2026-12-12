@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moch Ari Nasichuddin</title>
-<meta name="description" content="Moch Ari Nasichuddin, Senior Applied AI/ML Engineer in Yogyakarta, Indonesia. LLMs, RAG, agentic AI, Indonesian NLP and speech AI.">
+<title>Moch Ari Nasichuddin | AI agents, LLM evaluation and Indonesian NLP</title>
+<meta name="description" content="Moch Ari Nasichuddin, Senior Applied AI/ML Engineer in Yogyakarta, Indonesia. AI agent integration, LLM evaluation, Indonesian NLP and speech AI.">
 <meta name="google-site-verification" content="xAOfZpfvqEa2LNTlX7XzznSKUaXk-05Is_HeQM7u88k">
 <link rel="canonical" href="https://arynas.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://arynas.github.io/">
 <meta property="og:title" content="Moch Ari Nasichuddin | Applied AI/ML Engineer">
-<meta property="og:description" content="LLMs, RAG, agentic AI, Indonesian NLP and speech AI. Available for remote contract work.">
+<meta property="og:description" content="AI agent integration, LLM evaluation, Indonesian NLP and speech AI. Open to part-time remote work.">
 <meta property="og:image" content="https://arynas.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -23,7 +23,7 @@
   "mainEntity": {
     "@type": "Person",
     "name": "Moch Ari Nasichuddin",
-    "alternateName": "arynas",
+    "alternateName": ["Ari Nasichuddin", "arynas"],
     "image": "https://arynas.github.io/photo.jpg",
     "jobTitle": "Senior Applied AI/ML Engineer",
     "description": "Applied AI/ML engineer and technical leader working on agentic AI, LLM fine-tuning and evaluation, and Indonesian language and speech AI.",
@@ -44,129 +44,118 @@
 }
 </script>
 </head>
-<body>
-<nav class="top"><div class="wrap">
-  <a class="brand" href="./">Ari Nasichuddin</a>
+<body class="profile" id="top">
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><img src="favicon.svg" width="30" height="30" alt="">Ari Nasichuddin</a>
   <a href="#work">Work</a>
   <a href="#research">Research</a>
+  <a href="#talks">Talks</a>
   <a href="#experience">Experience</a>
   <a href="#contact">Contact</a>
 </div></nav>
-
 <main class="wrap">
-<header class="hero">
-  <div class="hero-top">
-    <img class="portrait" src="photo.jpg" alt="Portrait of Moch Ari Nasichuddin" width="120" height="120">
-    <div>
-      <h1>Moch Ari Nasichuddin, M.Eng.</h1>
-      <p class="role">Senior Applied AI/ML Engineer · LLM, RAG, NLP &amp; Speech AI</p>
+<header class="intro">
+  <img class="portrait" src="photo.jpg" alt="Moch Ari Nasichuddin" width="142" height="142">
+  <div>
+    <p class="eyebrow">Senior Applied AI/ML Engineer</p>
+    <h1>Moch Ari Nasichuddin<span>, M.Eng.</span></h1>
+    <p class="lead">I build and test AI agents in Indonesian and English. I check which tools they use, how they handle dates and whether their answers match the data.</p>
+    <p class="meta">Yogyakarta, Indonesia · Open to remote projects up to 21 hours a week</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:arynas92@gmail.com">Discuss a project</a>
+      <a href="https://www.linkedin.com/in/moch-ari-nasichuddin-bbb4abb8">LinkedIn</a>
+      <a href="https://github.com/arynas">GitHub</a>
     </div>
-  </div>
-  <p class="lead">I lead and build applied AI systems in Indonesia: agentic assistants, LLM fine-tuning, machine translation, and Indonesian speech recognition and synthesis. I care about evaluation that says clearly what a result can and cannot prove.</p>
-  <p class="meta">Sleman, Yogyakarta, Indonesia · Software since 2015, AI/ML since 2018 · Open to remote contract, freelance or fractional work (up to 21 hrs/week, evenings GMT+7)</p>
-  <div class="links">
-    <a class="btn primary" href="mailto:arynas92@gmail.com">Email me</a>
-    <a class="btn" href="https://www.linkedin.com/in/moch-ari-nasichuddin-bbb4abb8">LinkedIn</a>
-    <a class="btn" href="https://github.com/arynas">GitHub</a>
   </div>
 </header>
 
-<section id="demos">
-  <h2>Live demos</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>TorCons Medical</h3>
-      <p>Indonesian AI health assistant with a Chain-of-Thought toggle, from our medical assistant work (multi-turn chat, RAG, Direct versus CoT evaluation).</p>
-      <p class="note">A research demo. It is not clinically validated and is not medical advice.</p>
-      <a class="go" href="https://medical.torcons.ai/">medical.torcons.ai →</a>
-    </div>
-    <div class="card">
-      <h3>TorCons Translate</h3>
-      <p>Multilingual AI translator (Indonesian ⇄ English and more), from the machine translation work: MarianMT, M2M-100, then GemmaX-style CPT and SFT.</p>
-      <a class="go" href="https://translate.torcons.ai/">translate.torcons.ai →</a>
-    </div>
-    <div class="card">
-      <h3>Netray</h3>
-      <p>Media monitoring and analytics for Indonesian news and social media, built by PT Atmatech Global Informatika, where I lead data and AI.</p>
-      <a class="go" href="https://netray.id/">netray.id →</a>
-    </div>
-  </div>
-</section>
-
 <section id="work">
   <h2>Selected work</h2>
-  <div class="item">
-    <h3><a href="case-study.html">Making small models work for Indonesian agentic AI</a></h3>
-    <p class="when">Case study · 2025–2026</p>
-    <p>How we evaluated and adapted small local models for Indonesian function calling: no-tool behavior, tool choice, arguments and relative dates, plus the deployment trade-offs of quantization, backend and hardware.</p>
+  <div class="feature">
+    <div>
+      <p class="eyebrow">Open source · 2026</p>
+      <h3>Social Listening MCP</h3>
+      <p>I built a Python server that lets an AI agent answer questions about Indonesian news. Code counts the headlines. The model explains the result.</p>
+      <p>I used pairs of Indonesian and English questions to score tool choice and answer accuracy separately.</p>
+      <div class="resources">
+        <a href="https://github.com/arynas/Social-Listening-MCP">View code</a>
+        <a href="https://github.com/arynas/Social-Listening-MCP/releases/tag/data-2026-10-v2">Explore the dataset</a>
+      </div>
+    </div>
+    <div class="example">
+      <p class="eyebrow">Illustrative test · Fictional counts</p>
+      <p lang="id" class="question">“Berapa judul berita yang menyebut banjir pada 1–7 Oktober?”</p>
+      <p class="gloss">How many headlines mentioned floods on October 1–7?</p>
+      <fieldset>
+        <legend>Compare two answers</legend>
+        <input id="answer-a" type="radio" name="answer" checked><label for="answer-a">Answer A</label>
+        <input id="answer-b" type="radio" name="answer"><label for="answer-b">Answer B</label>
+        <div class="result a">
+          <strong>12 headlines · Oct 8–14</strong>
+          <p>The agent used the right tool but counted the following week.</p>
+        </div>
+        <div class="result b">
+          <strong>8 headlines · Oct 1–7</strong>
+          <p>The dates match the question and the answer matches the tool’s count.</p>
+        </div>
+      </fieldset>
+    </div>
   </div>
-  <div class="item">
-    <h3><a href="medical-evaluation.html">Evaluating an Indonesian medical assistant: Direct versus Chain-of-Thought</a></h3>
-    <p class="when">Case study · 2023–2026</p>
-    <p>A paired evaluation over 45 bilingual medical scenarios: what Chain-of-Thought cost in latency, which failures we found, and why finishing every test still doesn't prove medical correctness.</p>
+  <details class="data">
+    <summary>About the 144,722 headlines in the public dataset</summary>
+    <p>The <a href="https://github.com/arynas/Social-Listening-MCP/releases/tag/data-2026-10-v1">first release</a> covered October 1–14, 2026. Version 2 adds September. The headlines come from the <a href="https://www.gdeltproject.org/">GDELT Project</a>.</p>
+    <p>A model assigned the sentiment labels. I checked 100 by hand and agreed with 63. I use these labels as rough estimates.</p>
+  </details>
+  <div class="rows">
+    <div>
+      <h3><a href="case-study.html">Small models for Indonesian AI agents</a></h3>
+      <p>How we tested when to call a tool, which arguments to pass and how to interpret dates.</p>
+    </div>
+    <div>
+      <h3><a href="medical-evaluation.html">Evaluating a bilingual medical assistant</a></h3>
+      <p>What we learned by comparing direct and step-by-step answers, and why a completed response still needs expert review.</p>
+    </div>
   </div>
-  <div class="item">
-    <h3>Agentic model evaluation program</h3>
-    <ul>
-      <li>Led and directly contributed to an internal evaluation with 51 populated model and configuration sheets, covering no-tool behavior, tool selection, arguments, date reasoning, quantization, backends and CPU/GPU trade-offs.</li>
-      <li>Kept function-call generation separate from end-to-end task completion.</li>
-    </ul>
+  <div class="resources" id="demos">
+    <strong>Product links</strong>
+    <a href="https://medical.torcons.ai/">TorCons Medical</a>
+    <a href="https://translate.torcons.ai/">TorCons Translate</a>
+    <a href="https://netray.id/">Netray</a>
   </div>
-  <div class="item">
-    <h3>Medical AI and multimodal training</h3>
-    <ul>
-      <li>Designed and reviewed a Direct versus Chain-of-Thought evaluation across 45 bilingual medical scenarios. Both modes completed 45 of 45, and average total time rose from 28.41 s to 55.66 s with CoT. Completion did not prove medical correctness.</li>
-      <li>Led and contributed to a two-stage bilingual medical VLM pipeline (QLoRA and LoRA-MoE adapters) on a 24 GB GPU. Diagnosed adapter-freezing errors, gradient-checkpointing and graph-retention issues, loss scaling, masked labels, BF16 NaN and OOM. Smoke tests and an initial canary run completed; full end-to-end training is not yet complete.</li>
-      <li>Led multimodal experiment iterations from about 300 to about 36,000 examples, diagnosing under-training, metric defects, label noise and plateaus.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Indonesian speech AI and machine translation</h3>
-    <ul>
-      <li>Evaluated four Indonesian ASR configurations on the MEDISCO set (360 prediction rows and 4,553 reference words per file). Normalized WER ranged from 2.88% to 4.09%.</li>
-      <li>Worked across Wav2Vec2-XLSR, Whisper, Qwen3-ASR and Qwen3-TTS for data preparation, adaptation, evaluation, quantized inference and backend comparison.</li>
-      <li>Led translation work with MarianMT, M2M-100 and GemmaX-style CPT and SFT, and documented EOS, repetition, numeric-corruption and wrong-language failures.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Research practice and model stewardship</h3>
-    <ul>
-      <li>Identified train-test leakage and out-of-domain failures hidden by strong validation scores, and used them to limit model claims and plan follow-up tests.</li>
-      <li>Guided NER and sentiment systems from CRF, BiLSTM and TensorFlow/Keras to PyTorch and IndoBERT, driven by user edits and error analysis.</li>
-      <li>Set team practices for data splits, cross-validation, reproducible tests, changelogs and written experiment reviews.</li>
-      <li>Built a research knowledge base of 55 topic sheets and an architecture review of 18 model families.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>LLM-assisted knowledge bank enrichment for VR interview training</h3>
-    <p class="when">Research contribution · 2026</p>
-    <ul>
-      <li>Built the LLM-assisted expansion stage of a hybrid expert + LLM + human pipeline for the Convai AI knowledge bank of a VR job-interview simulator, generating question variations, gold answers and evaluation criteria from HR-expert seed questions.</li>
-      <li>Expanded 58 expert seed questions (Background, Past Behavior, Situational) into 73 entries; 49 were kept after HR-expert rating. Used a multi-provider client (OpenAI, DeepSeek, Gemini) with retries and budget caps.</li>
-      <li>Validation so far is a local content check. Upload to Convai, runtime interaction tests and before-and-after UX evaluation are still open.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>AI-assisted web systems for Yayasan Nurul Ishlahiyyah Annahdliyyah</h3>
-    <p class="when">Vibe coding · 2026</p>
-    <ul>
-      <li>Built the foundation's finance system with AI coding agents, replacing four Google Sheets: Next.js, TypeScript and Supabase, with Vitest, Playwright and GitHub Actions. Wrote the plan, user stories, wireframes and technical design first, then reviewed and merged 40 pull requests.</li>
-      <li>Migrated 13,156 historical rows for 138 students from 124 spreadsheet sources through a staged, Treasurer-approved import.</li>
-      <li>Continued the <a href="https://nurulishlahiyyah.id/">Pondok Pesantren Nurul Ishlahiyyah website</a> (React/Vite and Express) with AI-assisted development: student information pages, a WordPress-like back office, user management and a sanitised content editor, with deploys gated on passing CI.</li>
-    </ul>
-  </div>
+  <p class="caveat">TorCons Medical is a research demo. It does not provide medical advice.</p>
 </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
-    <dt>Agentic AI</dt><dd>Multi-agent workflows, function calling, tool selection, no-tool behavior, temporal reasoning, MCP, RAG</dd>
-    <dt>LLM training</dt><dd>CPT, SFT, LoRA, QLoRA, full fine-tuning, PEFT, LLaMA-Factory, Unsloth</dd>
-    <dt>Evaluation</dt><dd>Benchmark design, WER, TTFT, latency, throughput, peak memory, error analysis, leakage and OOD testing</dd>
-    <dt>Language &amp; speech</dt><dd>IndoBERT, Whisper, Wav2Vec2-XLSR, Qwen3-ASR, Qwen3-TTS, MarianMT, M2M-100, MetricX</dd>
-    <dt>Engineering</dt><dd>Python, PyTorch, TensorFlow/Keras, Transformers, FastAPI, Flask, Qdrant, vLLM, llama.cpp, Celery, RabbitMQ, gRPC</dd>
-    <dt>AI-assisted development</dt><dd>Vibe coding with AI coding agents to ship Next.js, TypeScript, React and Supabase web systems, guided by written specs, tests and CI</dd>
+<section id="research">
+  <h2>Research</h2>
+  <h3>Manuscripts in preparation</h3>
+  <dl class="papers">
+    <dt>Numbers by Code, Words by the Model</dt>
+    <dd>How can we check whether an agent’s report preserves the numbers returned by its tools?</dd>
+    <dt>Adding Tools Without Losing Accuracy</dt>
+    <dd>When we add tools for trends, spikes and comparisons, can the agent still answer the original questions? In my tests, clearer tool descriptions helped Qwen choose the right tool, especially for trends.</dd>
   </dl>
+  <h3>Research practice and leadership</h3>
+  <p>I set up repeatable tests and led reviews of training data, labels and errors on new data. Two questions guide my work on language and speech.</p>
+  <ul class="methods">
+    <li><strong>Translation.</strong> Did the model keep the quantities and use the requested language?</li>
+    <li><strong>Speech recognition.</strong> Does the average word error rate hide differences between speaker groups?</li>
+  </ul>
+  <h3>Selected publications</h3>
+  <ul class="records">
+    <li><time>2024</time><div><a href="https://doi.org/10.21831/jc.v21i1.71620">Strengthening digital citizenship through discourse analysis of presidential and vice-presidential candidates in the 2024 Presidential Election</a><small>Jurnal Civics · 21(1), 79–89</small></div></li>
+    <li><time>2019</time><div><a lang="id" href="https://doi.org/10.21831/elinvo.v4i2.28254">Topik Modeling Penelitian Dosen JPTEI UNY pada Google Scholar Menggunakan Latent Dirichlet Allocation</a><small>ELINVO · 4(2), 154–161</small></div></li>
+    <li><time>2018</time><div><a href="https://doi.org/10.22146/ijitee.36642">Performance Improvement Using CNN for Sentiment Analysis</a><small>IJITEE · 2(1), 9–14</small></div></li>
+  </ul>
+</section>
+
+<section id="talks">
+  <h2>Selected talks</h2>
+  <ul class="records">
+    <li><time datetime="2026-12-18">18 Dec 2026</time><div><strong lang="id">Dari Chatbot ke AI Agent: Belajar dari Torcons Analyst</strong><small>Informatics Talks · HIMATIKA UTY · Invited, upcoming</small></div></li>
+    <li><time>2025</time><div>Agentic RAG with Open Source: Enhancing Medical Case Studies<small>Qiscus TechTalk 128</small></div></li>
+    <li><time>2025</time><div>Artificial Intelligence in Education and Tourism: Local Opportunities for Yogyakarta<small>GARUDA Program · Binar Academy × DPD DIY</small></div></li>
+    <li><time>2024</time><div>Tackling High Computational Cost in LLM Fine-tuning with Unsloth<small>Baparekraf Developer Day</small></div></li>
+  </ul>
 </section>
 
 <section id="experience">
@@ -174,7 +163,7 @@
   <div class="item">
     <h3>Chief Data and Business Officer · PT Atmatech Global Informatika (Netray)</h3>
     <p class="when">Sep 2023 – present · Yogyakarta</p>
-    <p>Lead applied AI research and engineering across agentic systems, medical AI, machine translation, Indonesian ASR/TTS and multimodal model adaptation. Review model, data, training and integration failures and turn them into focused experiments and product decisions.</p>
+    <p>I lead research on AI agents, Indonesian NLP, medical AI, translation and speech. I review model errors with the team and help decide which experiments to run next.</p>
   </div>
   <div class="item">
     <h3>VP of Engineering · PT Atmatech Global Informatika</h3>
@@ -197,42 +186,15 @@
   </div>
 </section>
 
-<section id="research">
-  <h2>Research</h2>
-  <div class="item">
-    <h3>Interests</h3>
-    <p>I'm interested in trustworthy evaluation and adaptation of multilingual language models for low-resource settings, especially Indonesian and especially healthcare. In practice that means three questions I keep running into at work:</p>
-    <ul>
-      <li>How do we evaluate small models so the score reflects the real task? For example, keeping tool choice, arguments, dates and final answers as separate scores, and checking that the test set isn't leaking from training.</li>
-      <li>How do we adapt models to Indonesian with limited data and a single 24 GB GPU, and tell real gains from noise?</li>
-      <li>What can an evaluation honestly prove about a medical assistant, and what needs domain-expert review before anyone should claim it?</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Negative results I report</h3>
-    <ul>
-      <li>Train-test overlap in a social-sentiment dataset, and a deepfake-detection model that scored about 85–90% on validation but 0–40% on some new-source tests.</li>
-      <li>Monthly date ranges in Indonesian function calling stayed unsolved after targeted data updates.</li>
-      <li>Looping and identity leakage in the medical assistant remained open at the last review.</li>
-      <li>In LLM translation: EOS and repetition errors, numeric corruption, and answers in the wrong language.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Publications</h3>
-    <ul>
-      <li>Performance Improvement Using CNN for Sentiment Analysis (UGM, 2018)</li>
-      <li>Topic Modeling of JPTEI UNY Researchers on Google Scholar Using LDA (UNY, 2019)</li>
-      <li>Digital citizenship discourse analysis of the 2024 Indonesian presidential election (UNY)</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Talks</h3>
-    <ul>
-      <li><strong>Tackling High Computational Cost in LLM Fine-tuning with Unsloth</strong>, Baparekraf Developer Day, 2024</li>
-      <li><strong>Agentic RAG with Open Source: Enhancing Medical Case Studies</strong>, Qiscus TechTalk 128, 2025</li>
-      <li><strong>AI in Education and Tourism</strong>, GARUDA Program (Binar Academy × DPD DIY), 2025</li>
-    </ul>
-  </div>
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Agentic AI</dt><dd>Multi-agent workflows, function calling, tool selection, no-tool behavior, temporal reasoning, MCP, RAG</dd>
+    <dt>LLM training</dt><dd>CPT, SFT, LoRA, QLoRA, full fine-tuning, PEFT, LLaMA-Factory, Unsloth</dd>
+    <dt>Evaluation</dt><dd>Benchmark design, WER, TTFT, latency, throughput, peak memory, error analysis, leakage and OOD testing</dd>
+    <dt>Language &amp; speech</dt><dd>IndoBERT, BERTopic, Sentence-BERT, Whisper, Wav2Vec2-XLSR, Qwen3-ASR, Qwen3-TTS, MarianMT, M2M-100, MetricX</dd>
+    <dt>Engineering</dt><dd>Python, PyTorch, TensorFlow/Keras, Transformers, FastAPI, Flask, Qdrant, vLLM, llama.cpp, Celery, RabbitMQ, gRPC</dd>
+  </dl>
 </section>
 
 <section id="education">
@@ -244,16 +206,15 @@
 
 <section id="contact">
   <h2>Contact</h2>
-  <p>I'm available for remote AI/ML contract work: agentic systems, LLM fine-tuning and evaluation, and Indonesian language and speech AI.</p>
+  <h3>Have an AI project in mind?</h3>
+  <p>I can help connect an agent to your tools, build a test set or review where a system fails. Send me a short description of the task and what a good answer should look like.</p>
+  <p>I work remotely for up to 21 hours a week, including meetings. I usually work from 20:00 to 24:00 WIB (UTC+7). We can arrange daytime meetings in advance.</p>
   <div class="links">
     <a class="btn primary" href="mailto:arynas92@gmail.com">arynas92@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/moch-ari-nasichuddin-bbb4abb8">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/moch-ari-nasichuddin-bbb4abb8">LinkedIn</a>
   </div>
 </section>
 </main>
-
-<footer><div class="wrap">
-  Figures on this site come from project records I can trace. Team results are described as team work, and internal scores are not public benchmarks.
-</div></footer>
+<footer><div class="wrap">Moch Ari Nasichuddin · Yogyakarta <a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>

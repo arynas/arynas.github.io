@@ -95,3 +95,72 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--m
 .hero-top .role { margin-bottom: 0; }
 .portrait { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid var(--line); background: var(--surface); }
 @media (max-width: 560px) { .hero-top { flex-direction: column; align-items: flex-start; gap: 16px; } .portrait { width: 96px; height: 96px; } }
+
+/* Portfolio layout */
+nav.top .wrap { height: auto; min-height: 60px; gap: 12px 20px; padding-block: 12px; }
+nav.top .brand { display: inline-flex; gap: 9px; align-items: center; }
+.profile { --max: 924px; }
+.profile .wrap { padding-inline: clamp(18px, 4vw, 36px); }
+.profile section { padding-block: 36px; }
+.profile section h2, .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .105em; text-transform: uppercase; margin: 0 0 16px; }
+.profile section h2 { color: var(--muted); margin-bottom: 23px; }
+.intro { display: flex; gap: 35px; padding: 48px 0 42px; align-items: flex-start; }
+.intro .portrait { width: 142px; height: 142px; margin-top: 4px; }
+.intro .eyebrow { margin: 0 0 6px; }
+.intro h1 { font-size: clamp(30px, 5vw, 43px); letter-spacing: -.04em; line-height: 1.12; margin: 0; }
+.intro h1 span { color: var(--muted); font-size: .64em; font-weight: 500; letter-spacing: -.025em; }
+.intro .lead { font-size: 18px; line-height: 1.55; margin: 16px 0 12px; }
+.profile .links, .resources { display: flex; align-items: center; gap: 10px 20px; font-size: 15px; flex-wrap: wrap; }
+.profile .btn { font-weight: 600; }
+.profile .btn:hover { filter: brightness(1.12); }
+.profile .item p:not(.when), .rows p { margin: 6px 0; }
+.feature, .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.feature h3 { font-size: 28px; letter-spacing: -.03em; line-height: 1.2; }
+.feature .eyebrow { margin-bottom: 8px; }
+.feature p:not(.eyebrow) { margin: 12px 0; }
+.feature .resources { margin-top: 20px; font-weight: 600; }
+.example { background: var(--accent-soft); padding: 22px 24px; border-radius: 12px; font-size: 15px; }
+.example .question { font-size: 18px; font-weight: 600; line-height: 1.4; }
+.example .gloss { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.example fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.example legend, .example input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.example label { display: inline-block; padding: 5px 13px; background: var(--surface); border-radius: 6px; font-weight: 600; font-size: 14px; cursor: pointer; }
+.example input:checked + label { background: var(--accent); color: var(--bg); }
+.example label:hover { text-decoration: underline; }
+.example input:focus-visible + label, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.result { display: none; margin-top: 14px; line-height: 1.5; }
+#answer-a:checked ~ .a, #answer-b:checked ~ .b { display: block; }
+.feature .result p { margin: 4px 0 0; }
+.data { margin: 20px 0 26px; font-size: 15px; }
+summary { color: var(--accent); cursor: pointer; }
+summary:hover { text-decoration: underline; }
+.rows { padding: 24px 0; border-top: 1px solid var(--line); }
+.rows h3 { line-height: 1.45; }
+.profile .caveat { margin: 8px 0 0; }
+.papers { margin: 14px 0 28px; }
+.papers dt { font-weight: 600; }
+.papers dd { margin: 3px 0 16px; }
+.records { margin: 0; padding: 0; }
+.records li { display: grid; grid-template-columns: 105px 1fr; gap: 14px; margin: 16px 0 0; }
+.records time, .records small { display: block; font-size: 14px; color: var(--muted); padding-top: 2px; }
+.profile footer a { float: right; }
+@media (max-width: 760px) {
+  .intro { gap: 22px; }
+  .intro .portrait { width: 104px; height: 104px; }
+  .feature, .rows { grid-template-columns: 1fr; gap: 22px; }
+  .profile nav.top .brand { flex-basis: 100%; }
+}
+@media (max-width: 600px) {
+  nav.top .wrap { gap: 8px 14px; }
+  nav.top a:not(.brand) { font-size: 14px; }
+  nav.top .brand { flex-basis: 100%; }
+  .intro { flex-direction: column; padding: 28px 0; gap: 16px; }
+  .intro .portrait { width: 88px; height: 88px; }
+  .intro .lead { font-size: 17px; }
+  .profile section { padding: 26px 0; }
+  .profile section h2 { margin-bottom: 16px; }
+  .records li { grid-template-columns: 1fr; gap: 2px; }
+  .example { padding: 18px; }
+  .profile footer a { float: none; display: block; margin-top: 12px; }
+}
+.methods { margin-bottom: 28px; }
