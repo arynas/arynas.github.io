@@ -59,7 +59,7 @@
   <div>
     <p class="eyebrow">Senior Applied AI/ML Engineer</p>
     <h1>Moch Ari Nasichuddin<span>, M.Eng.</span></h1>
-    <p class="lead">I build and test AI agents in Indonesian and English. I check which tools they use, how they handle dates and whether their answers match the data.</p>
+    <p class="lead">I build and test AI agents. I also work on Indonesian speech and translation. I use what we learn from testing to decide what to build next.</p>
     <p class="meta">Yogyakarta, Indonesia · Open to remote projects up to 21 hours a week</p>
     <div class="links">
       <a class="btn primary" href="mailto:arynas92@gmail.com">Discuss a project</a>
@@ -69,6 +69,18 @@
   </div>
 </header>
 
+<section id="focus">
+  <h2>What I do</h2>
+  <dl class="practice">
+    <dt>AI agents and evaluation</dt>
+    <dd>I build assistants that use tools and search documents. I test the choice of tool, its inputs and the final answer separately.</dd>
+    <dt>Indonesian language AI</dt>
+    <dd>I adapt speech and translation models for Indonesian. I check where they make mistakes across languages, datasets and speaker groups.</dd>
+    <dt>Applied AI engineering</dt>
+    <dd>I build APIs and web apps around models. I write specifications and use automated tests to check changes before release.</dd>
+  </dl>
+</section>
+
 <section id="work">
   <h2>Selected work</h2>
   <div class="feature">
@@ -76,7 +88,7 @@
       <p class="eyebrow">Open source · 2026</p>
       <h3>Social Listening MCP</h3>
       <p>I built a Python server that lets an AI agent answer questions about Indonesian news. Code counts the headlines. The model explains the result.</p>
-      <p>I used pairs of Indonesian and English questions to score tool choice and answer accuracy separately.</p>
+      <p>I asked the same questions in Indonesian and English against a fixed set of headlines. Clearer tool descriptions helped Qwen choose the right tool, especially for questions about trends.</p>
       <div class="resources">
         <a href="https://github.com/arynas/Social-Listening-MCP">View code</a>
         <a href="https://github.com/arynas/Social-Listening-MCP/releases/tag/data-2026-10-v2">Explore the dataset</a>
@@ -101,21 +113,29 @@
       </fieldset>
     </div>
   </div>
+  <div class="evidence">
+    <div><strong>43,422</strong>headlines in the first release</div>
+    <div><strong>144,722</strong>headlines in version 2</div>
+    <div><strong>100</strong>sentiment labels I checked by hand</div>
+  </div>
   <details class="data">
-    <summary>About the 144,722 headlines in the public dataset</summary>
-    <p>The <a href="https://github.com/arynas/Social-Listening-MCP/releases/tag/data-2026-10-v1">first release</a> covered October 1–14, 2026. Version 2 adds September. The headlines come from the <a href="https://www.gdeltproject.org/">GDELT Project</a>.</p>
+    <summary>How I checked the data</summary>
+    <p>The <a href="https://github.com/arynas/Social-Listening-MCP/releases/tag/data-2026-10-v1">first release</a> covered October 1–14, 2026. Version 2 adds September 2026 and includes all the October headlines. The headlines come from the <a href="https://www.gdeltproject.org/">GDELT Project</a>.</p>
     <p>A model assigned the sentiment labels. I checked 100 by hand and agreed with 63. I use these labels as rough estimates.</p>
   </details>
-  <div class="rows">
+  <div class="rows highlights">
     <div>
-      <h3><a href="case-study.html">Small models for Indonesian AI agents</a></h3>
-      <p>How we tested when to call a tool, which arguments to pass and how to interpret dates.</p>
+      <h3><a href="medical-evaluation.html">Medical AI evaluation</a></h3>
+      <p class="number"><strong>45</strong> bilingual test scenarios</p>
+      <p>I helped lead tests of a medical assistant that retrieves documents. We checked speed, completion and answer quality. Some completed answers switched languages or gave incorrect definitions.</p>
     </div>
     <div>
-      <h3><a href="medical-evaluation.html">Evaluating a bilingual medical assistant</a></h3>
-      <p>What we learned by comparing direct and step-by-step answers, and why a completed response still needs expert review.</p>
+      <h3>School finance system</h3>
+      <p class="number"><strong>13,156</strong> historical rows migrated</p>
+      <p>I built a finance app with Next.js and Supabase to replace four Google Sheets. I moved the records in stages and used automated checks before release.</p>
     </div>
   </div>
+  <p class="more"><a href="case-study.html">Read how we tested small models for Indonesian AI agents →</a></p>
   <div class="resources" id="demos">
     <strong>Product links</strong>
     <a href="https://medical.torcons.ai/">TorCons Medical</a>
@@ -127,24 +147,38 @@
 
 <section id="research">
   <h2>Research</h2>
+  <h3>Selected research experience</h3>
+  <div class="research-topics">
+    <div><h4>Indonesian speech recognition</h4>
+      <p>I compared word error rates across speaker groups. The gap narrowed when I standardized capitalization, punctuation and spacing.</p></div>
+    <div><h4>Multilingual translation</h4>
+      <p>I helped adapt models for Indonesian translation. I checked whether they changed numbers, repeated text or used the wrong language.</p></div>
+    <div><h4>Efficient LLM fine-tuning</h4>
+      <p>I compared Hugging Face PEFT and Unsloth. I measured training time, peak GPU memory and task quality. The two setups also differed in precision and weight decay.</p></div>
+    <div><h4>Medical AI with retrieval</h4>
+      <p>We compared direct and step-by-step answers in Indonesian and English. We reviewed the errors that a simple completion check would miss.</p></div>
+  </div>
+  <h3>Research practice and leadership</h3>
+  <dl class="practice">
+    <dt>Repeatable tests</dt>
+    <dd>I set rules for keeping training, development and test data separate. I document the test steps and what changed between runs.</dd>
+    <dt>Failure reviews</dt>
+    <dd>I lead reviews of data leakage, noisy labels and errors on new data. I record what failed and use it to plan the next test.</dd>
+    <dt>Release decisions</dt>
+    <dd>I work with data, engineering and product teams to decide what is ready to deploy and what needs another test.</dd>
+  </dl>
   <h3>Manuscripts in preparation</h3>
   <dl class="papers">
     <dt>Numbers by Code, Words by the Model</dt>
     <dd>How can we check whether an agent’s report preserves the numbers returned by its tools?</dd>
     <dt>Adding Tools Without Losing Accuracy</dt>
-    <dd>When we add tools for trends, spikes and comparisons, can the agent still answer the original questions? In my tests, clearer tool descriptions helped Qwen choose the right tool, especially for trends.</dd>
+    <dd>Can an agent still answer the original questions after we add tools for trends, spikes and comparisons?</dd>
   </dl>
-  <h3>Research practice and leadership</h3>
-  <p>I set up repeatable tests and led reviews of training data, labels and errors on new data. Two questions guide my work on language and speech.</p>
-  <ul class="methods">
-    <li><strong>Translation.</strong> Did the model keep the quantities and use the requested language?</li>
-    <li><strong>Speech recognition.</strong> Does the average word error rate hide differences between speaker groups?</li>
-  </ul>
   <h3>Selected publications</h3>
   <ul class="records">
-    <li><time>2024</time><div><a href="https://doi.org/10.21831/jc.v21i1.71620">Strengthening digital citizenship through discourse analysis of presidential and vice-presidential candidates in the 2024 Presidential Election</a><small>Jurnal Civics · 21(1), 79–89</small></div></li>
-    <li><time>2019</time><div><a lang="id" href="https://doi.org/10.21831/elinvo.v4i2.28254">Topik Modeling Penelitian Dosen JPTEI UNY pada Google Scholar Menggunakan Latent Dirichlet Allocation</a><small>ELINVO · 4(2), 154–161</small></div></li>
-    <li><time>2018</time><div><a href="https://doi.org/10.22146/ijitee.36642">Performance Improvement Using CNN for Sentiment Analysis</a><small>IJITEE · 2(1), 9–14</small></div></li>
+    <li><time>2024</time><div><a href="https://doi.org/10.21831/jc.v21i1.71620">Strengthening digital citizenship through discourse analysis of presidential and vice-presidential candidates in the 2024 Presidential Election</a><small>Jurnal Civics · 21(1), 79–89 · Co-author</small></div></li>
+    <li><time>2019</time><div><a lang="id" href="https://doi.org/10.21831/elinvo.v4i2.28254">Topik Modeling Penelitian Dosen JPTEI UNY pada Google Scholar Menggunakan Latent Dirichlet Allocation</a><small>ELINVO · 4(2), 154–161 · Co-author</small></div></li>
+    <li><time>2018</time><div><a href="https://doi.org/10.22146/ijitee.36642">Performance Improvement Using CNN for Sentiment Analysis</a><small>IJITEE · 2(1), 9–14 · First author</small></div></li>
   </ul>
 </section>
 
@@ -176,10 +210,15 @@
     <p>Built and evaluated NLP, computer vision and speech recognition systems: sentiment analysis, topic modeling, face recognition and speech-to-text.</p>
   </div>
   <div class="item">
-    <h3>Earlier</h3>
+    <h3>Teaching</h3>
     <ul>
       <li>Subject Matter Expert in Data Science, Binar Academy (freelance, Jul–Dec 2022)</li>
       <li>Data Science Instructor, Waktukita.com (freelance, Nov–Dec 2020)</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Earlier engineering roles</h3>
+    <ul>
       <li>Full Stack Engineer, Wonderlabs.io (Sep 2017 – Feb 2018)</li>
       <li>Full Stack Web Developer, Komuri Geekgarden (Apr 2015 – Aug 2017)</li>
     </ul>
@@ -187,13 +226,14 @@
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
+  <h2>Technical methods and skills</h2>
   <dl class="skills">
     <dt>Agentic AI</dt><dd>Multi-agent workflows, function calling, tool selection, no-tool behavior, temporal reasoning, MCP, RAG</dd>
     <dt>LLM training</dt><dd>CPT, SFT, LoRA, QLoRA, full fine-tuning, PEFT, LLaMA-Factory, Unsloth</dd>
     <dt>Evaluation</dt><dd>Benchmark design, WER, TTFT, latency, throughput, peak memory, error analysis, leakage and OOD testing</dd>
     <dt>Language &amp; speech</dt><dd>IndoBERT, BERTopic, Sentence-BERT, Whisper, Wav2Vec2-XLSR, Qwen3-ASR, Qwen3-TTS, MarianMT, M2M-100, MetricX</dd>
-    <dt>Engineering</dt><dd>Python, PyTorch, TensorFlow/Keras, Transformers, FastAPI, Flask, Qdrant, vLLM, llama.cpp, Celery, RabbitMQ, gRPC</dd>
+    <dt>AI systems</dt><dd>Python, PyTorch, TensorFlow/Keras, Transformers, FastAPI, Flask, Qdrant, vLLM, llama.cpp, Celery, RabbitMQ, gRPC</dd>
+    <dt>Web engineering</dt><dd>Next.js, TypeScript, React, Supabase, written specifications, automated tests and continuous integration</dd>
   </dl>
 </section>
 
@@ -205,10 +245,17 @@
 </section>
 
 <section id="contact">
-  <h2>Contact</h2>
-  <h3>Have an AI project in mind?</h3>
-  <p>I can help connect an agent to your tools, build a test set or review where a system fails. Send me a short description of the task and what a good answer should look like.</p>
-  <p>I work remotely for up to 21 hours a week, including meetings. I usually work from 20:00 to 24:00 WIB (UTC+7). We can arrange daytime meetings in advance.</p>
+  <h2>Working together</h2>
+  <div class="collaboration">
+    <div>
+      <h3>Start with one workflow</h3>
+      <p>Show me a task your team wants an AI agent to handle. We can agree on what a good answer looks like. I can build a small test set and show you where the agent succeeds and where it needs work.</p>
+    </div>
+    <div>
+      <h3>Remote contract work</h3>
+      <p>Up to 21 hours a week, including meetings. I usually work from 20:00 to 24:00 WIB (UTC+7). We can arrange daytime meetings in advance.</p>
+    </div>
+  </div>
   <div class="links">
     <a class="btn primary" href="mailto:arynas92@gmail.com">arynas92@gmail.com</a>
     <a href="https://www.linkedin.com/in/moch-ari-nasichuddin-bbb4abb8">LinkedIn</a>
